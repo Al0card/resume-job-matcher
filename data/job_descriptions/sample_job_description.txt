@@ -1,0 +1,30 @@
+Nous recherchons un Ingénieur Data & IA pour rejoindre notre équipe et contribuer au développement de solutions intelligentes basées sur les données.
+
+Responsabilités :
+Concevoir et maintenir les pipelines de données et les flux de travail ETL
+
+Développer des solutions d'apprentissage automatique (Machine Learning) et de traitement du langage naturel (NLP)
+
+Traiter et analyser des données structurées et non structurées
+
+Travailler avec des plateformes cloud et des outils de données modernes
+
+Collaborer avec les équipes d'ingénierie et de produit
+
+Compétences requises :
+Python et SQL
+
+Fondamentaux du Machine Learning et du Deep Learning
+
+Expérience avec le NLP ou les applications basées sur les LLM
+
+Connaissance des outils et des flux de travail de l'ingénierie des données (Data Engineering)
+
+Maîtrise des plateformes cloud et de Docker
+
+Les plus (Souhaité) :
+Expérience avec Kafka, dbt ou BigQuery
+
+Connaissance des bases de données vectorielles ou des systèmes RAG
+
+Expérience dans le déploiement d'applications de Machine Learning

@@ -1,0 +1,94 @@
+{
+  "programming": [
+    "Python",
+    "SQL",
+    "Java",
+    "C++",
+    "JavaScript",
+    "TypeScript",
+    "Go",
+    "Scala",
+    "R",
+    "Bash"
+  ],
+
+  "data_science": [
+    "Pandas",
+    "NumPy",
+    "SciPy",
+    "Scikit-learn",
+    "Jupyter",
+    "Matplotlib",
+    "Seaborn",
+    "Statsmodels",
+    "XGBoost",
+    "LightGBM"
+  ],
+
+  "machine_learning": [
+    "PyTorch",
+    "TensorFlow",
+    "Keras",
+    "Transformers",
+    "Hugging Face",
+    "OpenCV",
+    "NLTK",
+    "spaCy",
+    "LangChain",
+    "LlamaIndex",
+    "RAG",
+    "LLMs"
+  ],
+
+  "data_engineering": [
+    "Apache Spark",
+    "Kafka",
+    "Airflow",
+    "dbt",
+    "BigQuery",
+    "Snowflake",
+    "PostgreSQL",
+    "MySQL",
+    "MongoDB",
+    "ETL",
+    "Data Pipelines",
+    "Delta Lake"
+  ],
+
+  "cloud": [
+    "AWS",
+    "GCP",
+    "Azure",
+    "Docker",
+    "Kubernetes",
+    "Terraform",
+    "Cloud Run",
+    "EC2",
+    "S3",
+    "IAM"
+  ],
+
+  "tools": [
+    "Git",
+    "GitHub",
+    "Linux",
+    "VS Code",
+    "Jenkins",
+    "CI/CD",
+    "Streamlit",
+    "FastAPI",
+    "Flask",
+    "REST APIs"
+  ],
+
+  "visualization": [
+    "Power BI",
+    "Tableau",
+    "Looker Studio",
+    "Matplotlib",
+    "Seaborn",
+    "Plotly",
+    "Excel",
+    "Dash"
+  ]
+}
